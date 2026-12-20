@@ -1,4 +1,4 @@
-![Shivendra Prasad · DTU CSE · Developer tools, backends and open source](./banner.svg)
+![Shivendra Prasad · DTU CSE · Developer tools, backends and open source](https://raw.githubusercontent.com/shdra06/shdra06/ab32ff2e94d69712b866aa6b4c9b89e9c877f58a/banner.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shivendra-prasad-cs/"><img src="./connect.svg" height="36" alt="LinkedIn"></a>
