@@ -1,85 +1,120 @@
-![Shivendra Prasad · DTU CSE · Developer tools, backends and open source](https://raw.githubusercontent.com/shdra06/shdra06/ab32ff2e94d69712b866aa6b4c9b89e9c877f58a/banner.svg)
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/shivendra-prasad-cs/"><img src="./connect.svg" height="36" alt="LinkedIn"></a>
-  <a href="https://github.com/shdra06?tab=repositories"><img src="./projects.svg" height="36" alt="Projects"></a>
-  <a href="https://github.com/search?q=author%3Ashdra06+is%3Apr+is%3Amerged&amp;type=pullrequests"><img src="./merges.svg" height="36" alt="Merged PRs"></a>
-  <a href="https://www.npmjs.com/package/ai-mind-map"><img src="./package.svg" height="36" alt="npm"></a>
-</p>
+# ⚡ Hey there, I'm Shivendra Prasad 👋
 
-## 👋 Hi, I'm Shivendra
+<a href="https://github.com/shdra06">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Science+%26+Engineering+%40+DTU;Former+SDE+Intern+%40+Shiflyn;Open+Source+Contributor+%7C+Python+%26+TypeScript;Backend+Development+%26+Applied+AI" alt="DTU CSE · Former software development intern at Shiflyn · Python and TypeScript" />
+</a>
 
-I'm studying **Computer Science and Engineering at Delhi Technological University** (B.Tech, 2024–2028). I build Python and TypeScript tools for problems I run into, like getting a screenshot from my phone onto my laptop or tracing a function through an unfamiliar codebase.
+<br/>
 
-At **Shiflyn**, I worked with founders and clinic staff to build **12 screens across two portals** for patient registration, scheduling, consultations and prescriptions. I also built the shared TypeScript components behind those screens during my June–August 2026 internship.
+<a href="https://www.linkedin.com/in/shivendra-prasad-cs/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/shdra06?tab=repositories"><img alt="GitHub Repos" src="https://img.shields.io/badge/GitHub_Repos-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/search?q=author%3Ashdra06+is%3Apr+is%3Amerged&amp;type=pullrequests"><img alt="Merged PRs" src="https://img.shields.io/badge/Merged_PRs-8957E5?style=for-the-badge&logo=git&logoColor=white" /></a>
+<a href="https://www.npmjs.com/package/ai-mind-map"><img alt="npm" src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></a>
 
-I'm looking for **software engineering internships** and **applied AI research opportunities**. I'm especially interested in developer tools, reliable APIs and how coding assistants find the right context.
+</div>
 
-## 🏆 Highlights
+---
 
-| | What I've done |
+### 💫 About Me
+
+I'm a **Computer Science and Engineering undergraduate at Delhi Technological University**. I work mostly in Python and TypeScript. Lately I've been building tools for reading codebases and sharing files between my phone and laptop.
+
+* 🏫 **Education** — B.Tech in CSE at **DTU** (2024–2028).
+* 💼 **Experience** — Software Development Intern at **Shiflyn** (June–August 2026). I worked with clinic staff to build 12 screens across two portals for appointments, patient registration, consultations and prescriptions.
+* 🧩 **Open source** — [6 merged PRs across 5 Python projects](https://github.com/search?q=author%3Ashdra06+is%3Apr+is%3Amerged&type=pullrequests), including Pillow and pyparsing.
+* 👥 **Leadership** — Co-Head at **SkillOp, DTU**. I co-organized PUSH TO MAIN and CodeBuild 1.0 and led sponsor outreach.
+* 🏆 **Achievements**
+  * 🥇 **1st place** at Hack2Days, DTU
+  * **Top 12 of 300 teams** at Brainwave
+  * **Top 45 of 500 teams** in DTU's Smart India Hackathon selection
+  * **Finalist** at Code Cubicle
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,js&perline=5" alt="C++, C, Python, TypeScript and JavaScript" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,react,nextjs,vite&perline=6" alt="FastAPI, Node.js, Express, React, Next.js and Vite" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,docker,git,github&perline=7" alt="PostgreSQL, SQLite, MongoDB, Redis, Docker, Git and GitHub" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,firebase,githubactions&perline=4" alt="PyTorch, TensorFlow, Firebase and GitHub Actions" />
+</div>
+
+<br/>
+
+<details open>
+<summary><b>Detailed Tech Breakdown</b></summary>
+
+| Category | Technologies |
 | --- | --- |
-| **Hackathons** | Won **Hack2Days at DTU**, placed in the **top 12 of 300** teams at Brainwave and the **top 45 of 500** at DTU's Smart India Hackathon selection. |
-| **Open source** | [Six merged PRs](https://github.com/search?q=author%3Ashdra06+is%3Apr+is%3Amerged&type=pullrequests) across **five Python projects**, including Pillow and pyparsing. |
-| **Community** | As **Co-Head of SkillOp**, I co-organized PUSH TO MAIN and CodeBuild 1.0 and led sponsor outreach. |
-
-## 🚀 Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/shdra06/Make-Good"><img width="100%" src="./refunds.svg" alt="Make Good"></a>
-<p>Which customers received a recalled batch? I matched packing records to orders and PayPal payments, then required a person to approve each payout.</p>
-<p><b>162 automated tests and 16 sandbox refunds.</b></p>
-<p><sub>TypeScript · Fastify · PostgreSQL</sub></p>
-<a href="https://github.com/shdra06/Make-Good"><b>Make Good</b></a> · PayPal AI Hackathon
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/shdra06/ai-mind-map"><img width="100%" src="./mindmap.svg" alt="AI Mind Map"></a>
-<p>A local MCP server that helps coding assistants trace calls across files. It stores a graph of symbols and their relationships between sessions.</p>
-<p><b>Indexes 12 languages and exposes 40+ tools.</b></p>
-<p><sub>Tree-sitter · SQLite · Node.js</sub></p>
-<a href="https://github.com/shdra06/ai-mind-map"><b>AI Mind Map</b></a> · <a href="https://www.npmjs.com/package/ai-mind-map">npm package ↗</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/shdra06/FlyShelf"><img width="100%" src="./clipboard.svg" alt="FlyShelf"></a>
-<p>Copy a snippet on Android and paste it on Windows. I built FlyShelf to move screenshots, files and clipboard history between my devices.</p>
-<p><b>Supports local transfers and remote relay.</b></p>
-<p><sub>Windows · Android · Firebase</sub></p>
-<a href="https://github.com/shdra06/FlyShelf"><b>FlyShelf</b></a> · <a href="https://github.com/shdra06/FlyShelf/releases/latest">Latest release ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/shdra06/MouseChord"><img width="100%" src="./shortcuts.svg" alt="MouseChord"></a>
-<p>Hold a mouse button and scroll to change the volume. The visual editor lets you map gestures, shortcuts and macros for each device.</p>
-<p><b>Checks for conflicting shortcuts.</b></p>
-<p><sub>Python · Windows · MIT</sub></p>
-<a href="https://github.com/shdra06/MouseChord"><b>MouseChord</b></a> · <a href="https://github.com/shdra06/MouseChord/releases/latest">Latest release ↗</a>
-</td>
-</tr>
-</table>
-
-## 🧰 My toolkit
-
-![Python, TypeScript, JavaScript, C++, Node.js, FastAPI, React, Next.js, PostgreSQL, Redis, SQLite, Docker, Git, pytest, PyTorch and TensorFlow](./stack.svg)
-
-<details>
-<summary><b>How I use these tools</b></summary>
-
-| Area | Tools and techniques |
-| --- | --- |
-| Backend | Node.js, Fastify, Express, FastAPI, REST APIs, job queues, idempotent requests |
-| Interfaces | React, Next.js, TypeScript, Vite |
-| AI and retrieval | MCP, Tree-sitter, embeddings, Qdrant, PyTorch, TensorFlow |
-| Data | PostgreSQL, SQLite, Redis, MongoDB |
-| Testing and delivery | pytest, Playwright, Docker, GitHub Actions |
+| **Languages** | Python, TypeScript, JavaScript, C++, C, SQL |
+| **Backend & Web** | FastAPI, Fastify, Node.js, Express, React, Next.js, REST APIs |
+| **Databases** | PostgreSQL, Redis, SQLite, MongoDB, Qdrant |
+| **AI & Developer Tools** | MCP, Tree-sitter, RAG, PyTorch, TensorFlow, Hugging Face |
+| **Testing & Delivery** | pytest, Playwright, Docker, Git, GitHub Actions |
 
 </details>
 
-## 🧩 Open source
+---
 
-One subtitle bug I worked on was easy to miss. A timestamp just below zero could round to zero and pass validation. [webvtt-py #273](https://github.com/glut23/webvtt-py/pull/273) checks the sign before rounding.
+### 🚀 Featured Engineering Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">💸 Make Good</h3>
+      <p align="center"><a href="https://github.com/shdra06/Make-Good"><img alt="Repo-Make Good" src="https://img.shields.io/badge/Repo-Make_Good-0052CC?style=flat-square&logo=github&logoColor=white" /></a></p>
+      <p>A recall and refund platform I built for the PayPal AI Hackathon. It matches shop orders and packing records to find customers who received a recalled batch.</p>
+      <ul>
+        <li><b>Stack</b> — TypeScript, Fastify, PostgreSQL, PayPal APIs</li>
+        <li>Tested 16 sandbox refunds and added a human approval step before payout.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🧠 AI Mind Map</h3>
+      <p align="center"><a href="https://github.com/shdra06/ai-mind-map"><img alt="Repo-AI Mind Map" src="https://img.shields.io/badge/Repo-AI_Mind_Map-8247E5?style=flat-square&logo=github&logoColor=white" /></a></p>
+      <p>A local MCP server that helps coding assistants trace a function across files and remember how parts of a project fit together.</p>
+      <ul>
+        <li><b>Stack</b> — TypeScript, Node.js, Tree-sitter, SQLite</li>
+        <li>Indexes 12 programming languages and exposes 40+ tools.</li>
+      </ul>
+      <p><a href="https://www.npmjs.com/package/ai-mind-map">View on npm</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">📋 FlyShelf</h3>
+      <p align="center"><a href="https://github.com/shdra06/FlyShelf"><img alt="Repo-FlyShelf" src="https://img.shields.io/badge/Repo-FlyShelf-0284C7?style=flat-square&logo=github&logoColor=white" /></a></p>
+      <p>A shared clipboard for Android and Windows. Copy text on your phone and paste it on your PC, or move screenshots and files between the two.</p>
+      <ul>
+        <li><b>Stack</b> — JavaScript, Firebase, Cloudflare Tunnels</li>
+        <li>Supports local network transfers and remote sync.</li>
+      </ul>
+      <p><a href="https://github.com/shdra06/FlyShelf/releases/latest">Download the latest release</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🖱️ MouseChord</h3>
+      <p align="center"><a href="https://github.com/shdra06/MouseChord"><img alt="Repo-MouseChord" src="https://img.shields.io/badge/Repo-MouseChord-0E8A6B?style=flat-square&logo=github&logoColor=white" /></a></p>
+      <p>A Windows utility that turns mouse buttons and gestures into shortcuts. Hold a button and scroll to change the volume.</p>
+      <ul>
+        <li><b>Stack</b> — Python, Windows</li>
+        <li>Includes a visual editor, device profiles and checks for conflicting shortcuts.</li>
+      </ul>
+      <p><a href="https://github.com/shdra06/MouseChord/releases/latest">Portable Windows release</a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🌱 Open Source Contributions
+
+One example from webvtt-py shows why the order of two operations matters. A negative subtitle timestamp could round to zero and slip through validation. The fix checks the sign before rounding.
 
 | Project | What changed | Merged PRs |
 | --- | --- | --- |
@@ -89,15 +124,37 @@ One subtitle bug I worked on was easy to miss. A timestamp just below zero could
 | **webvtt-py** | Preserved cue colors around escaped closing braces in SRT exports and fixed negative timestamp validation. | [#270](https://github.com/glut23/webvtt-py/pull/270) · [#273](https://github.com/glut23/webvtt-py/pull/273) |
 | **distlib** | Updated elapsed time when progress stops without a known total. | [#336](https://github.com/pypa/distlib/pull/336) |
 
-<sub>I used Codex to generate patches and tests for these contributions and disclosed that assistance upstream.</sub>
-
-## 📊 Contribution activity
-
-[![GitHub activity from 21 December 2025 to 20 December 2026. 138 active days, a longest streak of 33 days and six merged PRs across five projects.](./activity.svg)](https://github.com/shdra06?tab=overview)
-
-<sub>Snapshot of my public GitHub calendar on 20 December 2026. The streak counts consecutive calendar days with activity. [View current contributions](https://github.com/shdra06?tab=overview) · [Browse merged PRs](https://github.com/search?q=author%3Ashdra06+is%3Apr+is%3Amerged&type=pullrequests)</sub>
+<sub>I used Codex to generate patches and tests for these PRs and disclosed that assistance upstream.</sub>
 
 ---
 
-<h3 align="center">Let's work together</h3>
-<p align="center">Working on a Python library, a developer tool or AI for code search?<br><a href="https://www.linkedin.com/in/shivendra-prasad-cs/"><b>Connect on LinkedIn ↗</b></a> · <a href="https://github.com/shdra06?tab=repositories">Browse my projects</a></p>
+### 📊 GitHub Activity & Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shdra06&show_icons=true&theme=tokyonight&hide_border=true&count_private=false&title_color=38bdf8&text_color=94a3b8&icon_color=38bdf8&bg_color=0f172a" alt="Shivendra's GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shdra06&theme=tokyonight&hide_border=true&stroke=38bdf8&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakNum=38bdf8&sideNums=94a3b8&sideLabels=94a3b8&dates=64748b" alt="Shivendra's GitHub Streak" width="48%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shdra06&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=94a3b8&bg_color=0f172a" alt="Top Languages" width="380px" />
+</div>
+
+---
+
+### 🐍 Contribution Grid
+
+[![Shivendra's GitHub contribution grid from December 2025 to December 2026](./snake.svg)](https://github.com/shdra06?tab=overview)
+
+<sub>Snapshot from 20 December 2026 · [Live GitHub contributions](https://github.com/shdra06?tab=overview)</sub>
+
+---
+
+<div align="center">
+  <h3>🤝 Let's connect</h3>
+  <p>I'm looking for software engineering internships and applied AI research opportunities.<br/>If you're working on developer tools or Python libraries, I'd love to hear about it.</p>
+
+<a href="https://www.linkedin.com/in/shivendra-prasad-cs/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+</div>
