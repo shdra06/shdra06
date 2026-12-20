@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="268" viewBox="0 0 1080 268" role="img" aria-labelledby="name desc">
+  <title id="name">Shivendra Prasad</title>
+  <desc id="desc">Developer tools, backend systems and open source. A diagram shows two branches joining a commit.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.3"><stop stop-color="#0b1525"/><stop offset="1" stop-color="#103639"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.3" fill="#91dcd2" opacity=".23"/></pattern>
+    <clipPath id="clip"><rect width="1080" height="268" rx="21"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1080" height="268" fill="url(#bg)"/>
+    <rect x="670" width="410" height="268" fill="url(#grid)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="50" y="63" font-family="monospace" font-size="19" letter-spacing="2.8" fill="#71e2c2">@shdra06  /  DTU CSE</text>
+      <text x="46" y="149" font-size="70" font-weight="700" letter-spacing="-2.3" fill="#f6fbff">Shivendra Prasad</text>
+      <text x="51" y="206" font-size="25" fill="#c1d6e0">Developer tools  ·  Backend systems  ·  Open source</text>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-width="5">
+      <path d="M678 132H1090" stroke="#62dfc0"/>
+      <path d="M732 132C785 132 769 60 823 60H899C950 60 937 132 985 132" stroke="#77aafa"/>
+      <path d="M806 132C854 132 845 204 895 204H973C1019 204 1011 132 1064 132" stroke="#ffb174"/>
+    </g>
+    <g fill="#102832" stroke-width="5">
+      <g stroke="#62dfc0"><circle cx="732" cy="132" r="10"/><circle cx="806" cy="132" r="10"/><circle cx="985" cy="132" r="10"/></g>
+      <g stroke="#77aafa"><circle cx="823" cy="60" r="10"/><circle cx="899" cy="60" r="10"/></g>
+      <g stroke="#ffb174"><circle cx="895" cy="204" r="10"/><circle cx="973" cy="204" r="10"/></g>
+    </g>
+    <circle cx="985" cy="132" r="23" fill="none" stroke="#62dfc0" stroke-width="2" opacity=".5"/>
+  </g>
+</svg>
